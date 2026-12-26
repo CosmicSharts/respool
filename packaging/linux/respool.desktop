@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Respool
+GenericName=Family tape restorer
+Comment=Brings old family tapes back
+Exec=respool %F
+Icon=respool
+Terminal=false
+Categories=AudioVideo;Video;AudioVideoEditing;
+MimeType=video/dv;video/x-dv;video/mpeg;video/mp2t;video/mp4;video/quicktime;video/x-msvideo;video/x-matroska;inode/directory;
+Keywords=tape;vhs;camcorder;restore;deinterlace;
+StartupWMClass=respool

@@ -1,0 +1,36 @@
+[workspace]
+resolver = "3"
+members = ["engine", "cli", "faketape", "app"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "GPL-3.0-only"
+
+[workspace.dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+bytemuck = { version = "1", features = ["derive"] }
+wgpu = "30.0.2"
+pollster = "1"
+
+[profile.dev]
+opt-level = 1
+debug = 1
+[profile.dev.package."*"]
+opt-level = 3
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 4
+strip = true
+panic = "unwind"
+
+# Quick builds with nearly the speed of a release, for working on the code.
+[profile.fast]
+inherits = "release"
+lto = "off"
+codegen-units = 16
+incremental = true
+strip = false
+debug = 1

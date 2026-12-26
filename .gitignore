@@ -1,0 +1,8 @@
+target/
+*.mov
+*.mkv
+*.mp4
+*.dv
+*.avi
+*.mpg
+.DS_Store

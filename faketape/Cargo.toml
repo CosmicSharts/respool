@@ -1,0 +1,18 @@
+[package]
+name = "faketape"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Makes pretend tapes from clean films, and measures how well a repair brings the clean film back"
+
+[lib]
+name = "faketape"
+path = "src/lib.rs"
+
+[[bin]]
+name = "faketape"
+path = "src/main.rs"
+
+[dependencies]
+serde = { workspace = true }
+serde_json = { workspace = true }
